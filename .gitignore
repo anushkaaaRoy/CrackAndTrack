@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+crackandtrack.db
+storage/uploads/*
+storage/processed/*
+experiments/
+datasets/*
+!datasets/README.md
+*.pt
+*.pth
+*.onnx
+*.engine
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local uploads and generated processing output (including backend-relative storage).
+**/storage/uploads/**
+**/storage/processed/**
+
+# Dataset copies accidentally placed in the repository root.
+/RDD2022/
+/RDD2022_India/
+/prepared_yolov8n*/
+
+# Training output and exported checkpoints.
+**/runs/
+**/weights/
